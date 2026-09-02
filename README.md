@@ -1,15 +1,18 @@
 # Privacy Policy — Neon Cube Rush
 
-**Last updated: 31 July 2026**
+**Last updated: 2 September 2026**
 
-Neon Cube Rush is an arcade game. Most of it runs entirely on your device. Two
+Neon Cube Rush is an arcade game. Most of it runs entirely on your device. Four
 features reach the internet, and this policy explains exactly what they send:
 
 1. **Ads** — an optional "watch an ad to revive" offer on the death screen.
 2. **Duel mode** — an optional 1‑vs‑1 race against a friend who has your invite code.
+3. **The Game Center leaderboard** on iOS — your endless score, sent to Apple.
+4. **One optional in‑app purchase**, Neon Pro — handled entirely by Apple.
 
-There is no account, no sign‑in, no email collection, no analytics SDK of our own,
-and no in‑app purchases.
+We collect no email address, we run no analytics SDK of our own, and the game has
+no sign‑in of its own. On iOS it does use your existing Game Center account, and
+Neon Pro is tied to your Apple Account; both are described below.
 
 ## 1. Advertising (Google AdMob)
 
@@ -69,11 +72,48 @@ nicknames and scores in it, so please do not type anything into the name field t
 you would not want that person to see.
 
 A room is deleted once the match has been played, or when you generate a new invite
-code.
+code. The lobby displays a QR code that your friend reads with **their own camera
+app** — this app never accesses any camera.
 
 If you never open duel mode, none of this ever runs.
 
-## 3. What stays on your device
+## 3. Game Center leaderboard (iOS)
+
+On iOS the game signs in to **Apple Game Center** using the account already on your
+device, and reports your **endless‑mode score** to a single public leaderboard. Your
+Game Center alias — not your real name, unless you have set one as your alias — is
+what appears next to that score, and Apple decides who can see it based on your own
+Game Center privacy settings.
+
+Only the endless score is reported. Daily runs, the weekly challenge, per‑song
+records, Rush, Tower and the map ladder are all kept on your device alone.
+
+This uses Apple's own service, and Apple is the controller of the data it holds:
+Apple Privacy Policy: https://www.apple.com/legal/privacy/
+
+You can turn it off, or clear what has already been sent, in
+**iOS Settings → Game Center**. Nothing else in the game depends on it. Android
+builds report to **Google Play Games** in the same way and are governed by the
+Google policies linked in section 1.
+
+## 4. The one in‑app purchase (Neon Pro)
+
+Neon Pro is a single optional one‑time purchase that removes ads, lifts the play
+limit and makes the revive free. Buying it is handled **entirely by Apple**: the
+payment sheet is Apple's, and **we never see and never receive your name, card
+number, billing address or Apple Account email**. We receive no purchase report
+that identifies you.
+
+What the game does with it is local. It asks the App Store whether this Apple
+Account owns the item and stores the yes/no answer on the device, which is also how
+the purchase restores on a new device — you re‑download it from your Apple Account,
+not from us. If you request a refund, Apple tells the app and the game returns to
+its free state with your progress untouched.
+
+Apple's handling of the transaction is covered by the Apple Privacy Policy linked
+above. The game is fully playable without ever buying it.
+
+## 5. What stays on your device
 
 Saved in the app's own private storage and never transmitted:
 
@@ -84,31 +124,36 @@ Saved in the app's own private storage and never transmitted:
 - onboarding "already seen this hint" flags
 - any music files you import yourself
 
-The "best runs" list is local — it ranks your own runs on this device. Deleting the
-app deletes all of it.
+The "best runs" list inside the game is local — it ranks your own runs on this
+device. It is not the same thing as the Game Center leaderboard in section 3, which
+is the one place a score of yours leaves the device. Deleting the app deletes
+everything in the list above.
 
-## 4. Children
+## 6. Children
 
 Neon Cube Rush is **not directed to children under 13**, because it shows
-advertising that uses an advertising identifier. It contains no violence, no chat,
-no user‑generated content and no purchases, but it should not be treated as a
-children's app under COPPA or Google Play's Families policy.
+advertising that uses an advertising identifier. It contains no violence, no chat and no
+user‑generated content, and its single purchase is optional, but it should not be
+treated as a children's app under COPPA or Google Play's Families policy.
 
-## 5. Data retention and deletion
+## 7. Data retention and deletion
 
 - **On‑device data:** removed by uninstalling the app.
 - **Duel rooms:** deleted when the match ends or when a new code is generated. They
   contain a nickname and a score, and no identifier that links back to you.
 - **Ad data:** held by Google under its own retention policy; use the Google
   controls linked above, or reset your advertising identifier.
+- **Game Center score:** held by Apple; remove it in **iOS Settings → Game Center**.
+- **Purchase record:** held by Apple as part of your Apple Account purchase history.
+  We hold no copy of it.
 - Anything else: email us and we will help.
 
-## 6. Changes
+## 8. Changes
 
 If a future version collects more than this, the policy will be updated before that
 version is released and the store listing will be changed to match.
 
-## 7. Contact
+## 9. Contact
 
 sang89vh@icloud.com
 
@@ -116,16 +161,19 @@ sang89vh@icloud.com
 
 # Chính sách quyền riêng tư — Neon Cube Rush
 
-**Cập nhật lần cuối: 31/07/2026**
+**Cập nhật lần cuối: 02/09/2026**
 
 Neon Cube Rush là trò chơi arcade. Phần lớn trò chơi chạy hoàn toàn trên máy bạn.
-Chỉ có hai tính năng kết nối internet, và chính sách này nói rõ chúng gửi đi những gì:
+Có bốn tính năng kết nối internet, và chính sách này nói rõ chúng gửi đi những gì:
 
 1. **Quảng cáo** — lời mời tuỳ chọn "xem quảng cáo để hồi sinh" ở màn hình thua.
 2. **Đấu đôi** — đua 1‑đối‑1 tuỳ chọn với bạn bè có mã mời của bạn.
+3. **Bảng xếp hạng Game Center** trên iOS — điểm chế độ vô tận, gửi cho Apple.
+4. **Một khoản mua tuỳ chọn trong ứng dụng**, Neon Pro — do Apple xử lý toàn bộ.
 
-Không có tài khoản, không đăng nhập, không thu thập email, không SDK phân tích của
-riêng chúng tôi, và không mua hàng trong ứng dụng.
+Chúng tôi không thu thập email, không dùng SDK phân tích của riêng mình, và trò chơi
+không có hệ thống đăng nhập riêng. Trên iOS, trò chơi có dùng tài khoản Game Center
+sẵn có của bạn, và Neon Pro gắn với Apple Account của bạn; cả hai được nói rõ bên dưới.
 
 ## 1. Quảng cáo (Google AdMob)
 
@@ -182,11 +230,48 @@ Khi phòng tồn tại, nó chỉ chứa:
 bảo vệ bằng tài khoản** — bất kỳ ai có mã 6 ký tự đều đọc được hai biệt danh và điểm
 số trong đó, nên đừng nhập vào ô tên bất cứ điều gì bạn không muốn người đó thấy.
 
-Phòng bị xoá sau khi trận đấu đã diễn ra, hoặc khi bạn tạo mã mời mới.
+Phòng bị xoá sau khi trận đấu đã diễn ra, hoặc khi bạn tạo mã mời mới. Màn hình sảnh
+hiển thị mã QR để bạn bè của bạn quét bằng **ứng dụng camera của họ** — ứng dụng này
+không bao giờ truy cập bất kỳ camera nào.
 
 Nếu bạn không bao giờ mở đấu đôi, toàn bộ phần này không bao giờ chạy.
 
-## 3. Dữ liệu nằm lại trên máy bạn
+## 3. Bảng xếp hạng Game Center (iOS)
+
+Trên iOS, trò chơi đăng nhập **Apple Game Center** bằng tài khoản đã có sẵn trên máy
+bạn, và gửi **điểm chế độ vô tận** lên một bảng xếp hạng công khai duy nhất. Cái hiện
+lên cạnh điểm đó là **biệt danh Game Center** của bạn — không phải tên thật, trừ khi
+bạn tự đặt tên thật làm biệt danh — và Apple quyết định ai được nhìn thấy nó dựa trên
+cài đặt riêng tư Game Center của chính bạn.
+
+Chỉ điểm chế độ vô tận được gửi đi. Lượt chơi hằng ngày, thử thách tuần, kỷ lục theo
+bài hát, Rush, Tháp và chuỗi màn chơi đều chỉ nằm trên máy bạn.
+
+Đây là dịch vụ của Apple, và Apple là bên kiểm soát dữ liệu đó:
+Chính sách quyền riêng tư của Apple: https://www.apple.com/legal/privacy/
+
+Bạn có thể tắt, hoặc xoá những gì đã gửi, trong **Cài đặt iOS → Game Center**. Không
+tính năng nào khác trong trò chơi phụ thuộc vào nó. Bản Android gửi lên **Google Play
+Games** theo cách tương tự, chịu điều chỉnh bởi các chính sách Google đã dẫn ở mục 1.
+
+## 4. Khoản mua duy nhất trong ứng dụng (Neon Pro)
+
+Neon Pro là một khoản mua tuỳ chọn, trả một lần, để tắt quảng cáo, bỏ giới hạn lượt
+chơi và cho hồi sinh miễn phí. Việc mua do **Apple xử lý hoàn toàn**: bảng thanh toán
+là của Apple, và **chúng tôi không bao giờ nhìn thấy hay nhận được tên, số thẻ, địa chỉ
+thanh toán hay email Apple Account của bạn**. Chúng tôi không nhận báo cáo mua hàng nào
+có thể nhận dạng bạn.
+
+Phần trò chơi làm với nó nằm hoàn toàn trên máy. Ứng dụng hỏi App Store xem Apple
+Account này có sở hữu món đó không, rồi lưu câu trả lời có/không trên máy — đó cũng là
+cách khoản mua được khôi phục trên máy mới: bạn tải lại từ Apple Account của mình, chứ
+không phải từ chúng tôi. Nếu bạn yêu cầu hoàn tiền, Apple báo cho ứng dụng và trò chơi
+trở về trạng thái miễn phí, tiến độ chơi giữ nguyên.
+
+Việc Apple xử lý giao dịch chịu điều chỉnh bởi Chính sách quyền riêng tư của Apple đã
+dẫn ở trên. Không mua nó thì trò chơi vẫn chơi được đầy đủ.
+
+## 5. Dữ liệu nằm lại trên máy bạn
 
 Lưu trong vùng riêng của ứng dụng và không bao giờ được gửi đi:
 
@@ -197,30 +282,36 @@ Lưu trong vùng riêng của ứng dụng và không bao giờ được gửi �
 - cờ đánh dấu đã xem hướng dẫn
 - các tệp nhạc bạn tự nhập vào
 
-Danh sách "lượt chơi hay nhất" chỉ mang tính cục bộ — xếp hạng các lượt chơi của
-chính bạn trên máy này. Gỡ ứng dụng là xoá sạch.
+Danh sách "lượt chơi hay nhất" bên trong trò chơi chỉ mang tính cục bộ — xếp hạng các
+lượt chơi của chính bạn trên máy này. Nó không phải bảng xếp hạng Game Center ở mục 3,
+nơi duy nhất mà một điểm số của bạn rời khỏi máy. Gỡ ứng dụng là xoá sạch mọi thứ
+trong danh sách trên.
 
-## 4. Trẻ em
+## 6. Trẻ em
 
 Neon Cube Rush **không hướng đến trẻ em dưới 13 tuổi**, vì trò chơi hiển thị quảng
 cáo có sử dụng mã định danh quảng cáo. Trò chơi không có bạo lực, không trò chuyện,
-không nội dung do người dùng tạo và không có mua hàng, nhưng không nên được xem là
-ứng dụng dành cho trẻ em theo COPPA hay chính sách Families của Google Play.
+không nội dung do người dùng tạo, và khoản mua duy nhất của nó là tuỳ chọn, nhưng
+không nên được xem là ứng dụng dành cho trẻ em theo COPPA hay chính sách Families
+của Google Play.
 
-## 5. Lưu giữ và xoá dữ liệu
+## 7. Lưu giữ và xoá dữ liệu
 
 - **Dữ liệu trên máy:** gỡ ứng dụng là xoá hết.
 - **Phòng đấu đôi:** xoá khi trận đấu kết thúc hoặc khi bạn tạo mã mới. Phòng chỉ
   chứa một biệt danh và một điểm số, không có mã định danh nào truy ngược về bạn.
 - **Dữ liệu quảng cáo:** do Google lưu giữ theo chính sách riêng của Google; hãy dùng
   các tuỳ chọn đã dẫn ở trên, hoặc đặt lại mã định danh quảng cáo.
+- **Điểm Game Center:** do Apple lưu giữ; xoá trong **Cài đặt iOS → Game Center**.
+- **Bản ghi mua hàng:** do Apple lưu trong lịch sử mua của Apple Account. Chúng tôi
+  không giữ bản sao nào.
 - Trường hợp khác: gửi email cho chúng tôi, chúng tôi sẽ hỗ trợ.
 
-## 6. Thay đổi
+## 8. Thay đổi
 
 Nếu phiên bản sau thu thập nhiều hơn những gì nêu ở đây, chính sách sẽ được cập nhật
 trước khi phát hành và thông tin trên cửa hàng cũng sẽ được sửa cho khớp.
 
-## 7. Liên hệ
+## 9. Liên hệ
 
 sang89vh@icloud.com
